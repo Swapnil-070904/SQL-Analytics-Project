@@ -1,0 +1,131 @@
+product_key,product_name,category,subcategory,cost,last_sold_date,recency,total_sales,product_segment,total_customers,total_orders,total_quantity,avg_selling_price,avg_order_revenue,lifespan,avg_monthly_revenue
+3,"Mountain-100 Black- 38",Bikes,"Mountain Bikes",1898,2011-12-27,165,165375,High-Performer,49,49,49,3375,3375,11,15034
+4,"Mountain-100 Black- 42",Bikes,"Mountain Bikes",1898,2011-12-27,165,151875,High-Performer,45,45,45,3375,3375,11,13807
+5,"Mountain-100 Black- 44",Bikes,"Mountain Bikes",1898,2011-12-21,165,202500,High-Performer,60,60,60,3375,3375,11,18409
+6,"Mountain-100 Black- 48",Bikes,"Mountain Bikes",1898,2011-12-26,165,192375,High-Performer,57,57,57,3375,3375,11,17489
+7,"Mountain-100 Silver- 38",Bikes,"Mountain Bikes",1912,2011-12-22,165,197200,High-Performer,58,58,58,3400,3400,11,17927
+8,"Mountain-100 Silver- 42",Bikes,"Mountain Bikes",1912,2011-12-28,165,142800,High-Performer,42,42,42,3400,3400,11,12982
+9,"Mountain-100 Silver- 44",Bikes,"Mountain Bikes",1912,2011-12-12,165,166600,High-Performer,49,49,49,3400,3400,11,15145
+10,"Mountain-100 Silver- 48",Bikes,"Mountain Bikes",1912,2011-12-23,165,122400,High-Performer,36,36,36,3400,3400,11,11127
+16,"Road-150 Red- 44",Bikes,"Road Bikes",2171,2011-12-28,165,1005418,High-Performer,281,281,281,3578,3578,11,91402
+17,"Road-150 Red- 48",Bikes,"Road Bikes",2171,2011-12-28,165,1205786,High-Performer,337,337,337,3578,3578,11,109617
+18,"Road-150 Red- 52",Bikes,"Road Bikes",2171,2011-12-27,165,1080556,High-Performer,302,302,302,3578,3578,11,98232
+19,"Road-150 Red- 56",Bikes,"Road Bikes",2171,2011-12-27,165,1055510,High-Performer,295,295,295,3578,3578,11,95955
+20,"Road-150 Red- 62",Bikes,"Road Bikes",2171,2011-12-28,165,1202208,High-Performer,336,336,336,3578,3578,11,109292
+36,"Road-650 Black- 44",Bikes,"Road Bikes",487,2012-12-26,153,47565,Mid-Range,63,63,63,755,755,23,2068
+37,"Road-650 Black- 48",Bikes,"Road Bikes",487,2012-12-25,153,45552,Mid-Range,60,60,60,759,759,20,2278
+38,"Road-650 Black- 52",Bikes,"Road Bikes",487,2012-12-19,153,66915,High-Performer,89,89,89,752,752,22,3042
+39,"Road-650 Black- 58",Bikes,"Road Bikes",487,2012-12-18,153,57996,High-Performer,76,76,76,763,763,23,2522
+40,"Road-650 Black- 60",Bikes,"Road Bikes",487,2012-12-12,153,57156,High-Performer,76,76,76,752,752,22,2598
+41,"Road-650 Black- 62",Bikes,"Road Bikes",487,2012-12-18,153,49047,Mid-Range,65,65,65,755,755,23,2132
+42,"Road-650 Red- 44",Bikes,"Road Bikes",487,2012-12-25,153,54528,High-Performer,72,72,72,757,757,23,2371
+43,"Road-650 Red- 48",Bikes,"Road Bikes",487,2012-12-27,153,66720,High-Performer,88,88,88,758,758,23,2901
+44,"Road-650 Red- 52",Bikes,"Road Bikes",487,2012-12-21,153,46083,Mid-Range,61,61,61,755,755,23,2004
+45,"Road-650 Red- 58",Bikes,"Road Bikes",487,2012-12-18,153,56346,High-Performer,74,74,74,761,761,22,2561
+46,"Road-650 Red- 60",Bikes,"Road Bikes",487,2012-12-23,153,40071,Mid-Range,53,53,53,756,756,22,1821
+47,"Road-650 Red- 62",Bikes,"Road Bikes",487,2012-12-05,154,57381,High-Performer,75,75,75,765,765,22,2608
+48,"Road-250 Red- 44",Bikes,"Road Bikes",1519,2012-12-25,153,351792,High-Performer,144,144,144,2443,2443,11,31981
+49,"Road-250 Red- 48",Bikes,"Road Bikes",1519,2012-12-24,153,395766,High-Performer,162,162,162,2443,2443,11,35979
+50,"Road-250 Red- 52",Bikes,"Road Bikes",1519,2012-12-25,153,324919,High-Performer,133,133,133,2443,2443,11,29538
+104,"Mountain Bottle Cage",Accessories,"Bottles and Cages",4,2014-01-28,140,20340,Mid-Range,2004,2025,2034,10,10,13,1565
+105,"Road Bottle Cage",Accessories,"Bottles and Cages",3,2014-01-25,140,15399,Mid-Range,1699,1711,1711,9,9,12,1283
+106,"Mountain-500 Black- 40",Bikes,"Mountain Bikes",295,2013-12-13,141,25920,Mid-Range,48,48,48,540,540,11,2356
+107,"Mountain-500 Black- 42",Bikes,"Mountain Bikes",295,2013-12-25,141,26460,Mid-Range,49,49,49,540,540,11,2405
+108,"Mountain-500 Black- 44",Bikes,"Mountain Bikes",295,2013-12-25,141,31320,Mid-Range,58,58,58,540,540,11,2847
+109,"Mountain-500 Black- 48",Bikes,"Mountain Bikes",295,2013-12-26,141,30240,Mid-Range,56,56,56,540,540,11,2749
+110,"Mountain-500 Black- 52",Bikes,"Mountain Bikes",295,2013-12-24,141,22140,Mid-Range,41,41,41,540,540,11,2013
+111,"Mountain-500 Silver- 40",Bikes,"Mountain Bikes",308,2013-12-26,141,25425,Mid-Range,45,45,45,565,565,11,2311
+112,"Mountain-500 Silver- 42",Bikes,"Mountain Bikes",308,2013-12-27,141,25425,Mid-Range,45,45,45,565,565,11,2311
+113,"Mountain-500 Silver- 44",Bikes,"Mountain Bikes",308,2013-12-25,141,22035,Mid-Range,39,39,39,565,565,11,2003
+114,"Mountain-500 Silver- 48",Bikes,"Mountain Bikes",308,2013-12-27,141,28250,Mid-Range,50,50,50,565,565,11,2568
+115,"Mountain-500 Silver- 52",Bikes,"Mountain Bikes",308,2013-12-25,141,27120,Mid-Range,48,48,48,565,565,11,2465
+116,"Mountain-400-W Silver- 38",Bikes,"Mountain Bikes",420,2013-12-27,141,113812,High-Performer,148,148,148,769,769,11,10347
+117,"Mountain-400-W Silver- 40",Bikes,"Mountain Bikes",420,2013-12-24,141,98432,High-Performer,128,128,128,769,769,11,8948
+118,"Mountain-400-W Silver- 42",Bikes,"Mountain Bikes",420,2013-12-27,141,99201,High-Performer,129,129,129,769,769,11,9018
+119,"Mountain-400-W Silver- 46",Bikes,"Mountain Bikes",420,2013-12-24,141,106122,High-Performer,138,138,138,769,769,11,9647
+120,"Mountain-200 Black- 38",Bikes,"Mountain Bikes",1252,2013-12-28,141,1292559,High-Performer,564,581,581,2225,2225,23,56198
+121,"Mountain-200 Black- 42",Bikes,"Mountain Bikes",1252,2013-12-28,141,1363128,High-Performer,604,614,614,2220,2220,23,59266
+122,"Mountain-200 Black- 46",Bikes,"Mountain Bikes",1252,2013-12-27,141,1373454,High-Performer,600,620,620,2215,2215,23,59715
+123,"Mountain-200 Silver- 38",Bikes,"Mountain Bikes",1266,2013-12-28,141,1339394,High-Performer,583,596,596,2247,2247,23,58235
+124,"Mountain-200 Silver- 42",Bikes,"Mountain Bikes",1266,2013-12-28,141,1257368,High-Performer,547,560,560,2245,2245,23,54668
+125,"Mountain-200 Silver- 46",Bikes,"Mountain Bikes",1266,2013-12-28,141,1298709,High-Performer,566,579,579,2243,2243,23,56466
+126,"Road-750 Black- 44",Bikes,"Road Bikes",344,2013-12-28,141,194400,High-Performer,360,360,360,540,540,11,17673
+127,"Road-750 Black- 48",Bikes,"Road Bikes",344,2013-12-28,141,196020,High-Performer,363,363,363,540,540,11,17820
+128,"Road-750 Black- 52",Bikes,"Road Bikes",344,2013-12-28,141,208440,High-Performer,386,386,386,540,540,12,17370
+129,"Road-750 Black- 58",Bikes,"Road Bikes",344,2013-12-28,141,180360,High-Performer,334,334,334,540,540,11,16396
+130,"Road-550-W Yellow- 38",Bikes,"Road Bikes",713,2013-12-26,141,293760,High-Performer,267,270,270,1088,1088,23,12772
+131,"Road-550-W Yellow- 40",Bikes,"Road Bikes",713,2013-12-28,141,289880,High-Performer,264,266,266,1090,1090,23,12603
+132,"Road-550-W Yellow- 42",Bikes,"Road Bikes",713,2013-12-26,141,334440,High-Performer,303,306,306,1093,1093,23,14541
+133,"Road-550-W Yellow- 44",Bikes,"Road Bikes",713,2013-12-27,141,312200,High-Performer,286,287,287,1088,1088,23,13574
+134,"Road-550-W Yellow- 48",Bikes,"Road Bikes",713,2013-12-27,141,283680,High-Performer,258,261,261,1087,1087,22,12895
+135,"Road-350-W Yellow- 40",Bikes,"Road Bikes",1083,2013-12-27,141,418446,High-Performer,246,246,246,1701,1701,11,38041
+136,"Road-350-W Yellow- 42",Bikes,"Road Bikes",1083,2013-12-27,141,399735,High-Performer,235,235,235,1701,1701,11,36340
+137,"Road-350-W Yellow- 44",Bikes,"Road Bikes",1083,2013-12-27,141,367416,High-Performer,216,216,216,1701,1701,11,33401
+138,"Road-350-W Yellow- 48",Bikes,"Road Bikes",1083,2013-12-25,141,394632,High-Performer,232,232,232,1701,1701,11,35876
+139,"Road-250 Black- 44",Bikes,"Road Bikes",1555,2013-12-27,141,628384,High-Performer,266,271,271,2319,2319,23,27321
+140,"Road-250 Black- 48",Bikes,"Road Bikes",1555,2013-12-28,141,691213,High-Performer,289,298,298,2320,2320,23,30053
+141,"Road-250 Black- 52",Bikes,"Road Bikes",1555,2013-12-25,141,734425,High-Performer,312,319,319,2302,2302,23,31932
+142,"Road-250 Black- 58",Bikes,"Road Bikes",1555,2013-12-26,141,622026,High-Performer,265,270,270,2304,2304,23,27045
+143,"Road-250 Red- 58",Bikes,"Road Bikes",1555,2013-12-27,141,702666,High-Performer,301,306,306,2296,2296,23,30551
+144,"Touring-3000 Blue- 44",Bikes,"Touring Bikes",461,2013-12-28,141,39326,Mid-Range,53,53,53,742,742,11,3575
+145,"Touring-3000 Blue- 50",Bikes,"Touring Bikes",461,2013-12-23,141,35616,Mid-Range,48,48,48,742,742,11,3238
+146,"Touring-3000 Blue- 54",Bikes,"Touring Bikes",461,2013-12-17,141,40810,Mid-Range,55,55,55,742,742,11,3710
+147,"Touring-3000 Blue- 58",Bikes,"Touring Bikes",461,2013-12-27,141,42294,Mid-Range,57,57,57,742,742,11,3845
+148,"Touring-3000 Blue- 62",Bikes,"Touring Bikes",461,2013-12-23,141,47488,Mid-Range,64,64,64,742,742,10,4749
+149,"Touring-3000 Yellow- 44",Bikes,"Touring Bikes",461,2013-12-28,141,43778,Mid-Range,59,59,59,742,742,10,4378
+150,"Touring-3000 Yellow- 50",Bikes,"Touring Bikes",461,2013-12-27,141,43778,Mid-Range,59,59,59,742,742,11,3980
+151,"Touring-3000 Yellow- 54",Bikes,"Touring Bikes",461,2013-12-09,141,35616,Mid-Range,48,48,48,742,742,10,3562
+152,"Touring-3000 Yellow- 58",Bikes,"Touring Bikes",461,2013-12-27,141,34874,Mid-Range,47,47,47,742,742,11,3170
+153,"Touring-3000 Yellow- 62",Bikes,"Touring Bikes",461,2013-12-26,141,37100,Mid-Range,50,50,50,742,742,11,3373
+154,"Touring-2000 Blue- 46",Bikes,"Touring Bikes",755,2013-12-27,141,117855,High-Performer,97,97,97,1215,1215,11,10714
+155,"Touring-2000 Blue- 50",Bikes,"Touring Bikes",755,2013-12-27,141,128790,High-Performer,106,106,106,1215,1215,11,11708
+156,"Touring-2000 Blue- 54",Bikes,"Touring Bikes",755,2013-12-28,141,106920,High-Performer,88,88,88,1215,1215,11,9720
+157,"Touring-2000 Blue- 60",Bikes,"Touring Bikes",755,2013-12-28,141,98415,High-Performer,81,81,81,1215,1215,11,8947
+158,"Touring-1000 Blue- 46",Bikes,"Touring Bikes",1482,2013-12-23,141,421968,High-Performer,177,177,177,2384,2384,11,38361
+159,"Touring-1000 Blue- 50",Bikes,"Touring Bikes",1482,2013-12-28,141,357600,High-Performer,150,150,150,2384,2384,11,32509
+160,"Touring-1000 Blue- 54",Bikes,"Touring Bikes",1482,2013-12-27,141,381440,High-Performer,160,160,160,2384,2384,11,34676
+161,"Touring-1000 Blue- 60",Bikes,"Touring Bikes",1482,2013-12-27,141,350448,High-Performer,147,147,147,2384,2384,11,31859
+162,"Touring-1000 Yellow- 46",Bikes,"Touring Bikes",1482,2013-12-28,141,410048,High-Performer,170,172,172,2384,2384,11,37277
+163,"Touring-1000 Yellow- 50",Bikes,"Touring Bikes",1482,2013-12-23,141,359984,High-Performer,150,151,151,2384,2384,11,32726
+164,"Touring-1000 Yellow- 54",Bikes,"Touring Bikes",1482,2013-12-27,141,376672,High-Performer,158,158,158,2384,2384,11,34243
+165,"Touring-1000 Yellow- 60",Bikes,"Touring Bikes",1482,2013-12-23,141,333760,High-Performer,140,140,140,2384,2384,11,30342
+166,"AWC Logo Cap",Clothing,Caps,7,2014-01-28,140,19710,Mid-Range,2132,2190,2190,9,9,12,1643
+168,"Bike Wash - Dissolver",Accessories,Cleaners,3,2014-01-28,140,7272,Low-Performer,875,908,909,8,8,12,606
+174,"Fender Set - Mountain",Accessories,Fenders,8,2014-01-28,140,46662,Mid-Range,2110,2121,2121,22,22,12,3889
+233,"Half-Finger Gloves- L",Clothing,Gloves,9,2014-01-28,140,10632,Mid-Range,437,443,443,24,24,12,886
+234,"Half-Finger Gloves- M",Clothing,Gloves,9,2014-01-28,140,11976,Mid-Range,488,499,499,24,24,12,998
+235,"Half-Finger Gloves- S",Clothing,Gloves,9,2014-01-25,140,11688,Mid-Range,478,487,487,24,24,12,974
+244,"Sport-100 Helmet- Black",Accessories,Helmets,13,2014-01-28,140,72975,High-Performer,2024,2085,2085,35,35,13,5613
+245,"Sport-100 Helmet- Blue",Accessories,Helmets,13,2014-01-28,140,74375,High-Performer,2049,2124,2125,35,35,13,5721
+246,"Sport-100 Helmet- Red",Accessories,Helmets,13,2014-01-28,140,78050,High-Performer,2147,2230,2230,35,35,13,6004
+247,"Hydration Pack - 70 oz.",Accessories,"Hydration Packs",21,2014-01-28,140,40315,Mid-Range,719,733,733,55,55,12,3360
+248,"Long-Sleeve Logo Jersey- L",Clothing,Jerseys,38,2014-01-28,140,22650,Mid-Range,449,452,453,50,50,13,1742
+249,"Long-Sleeve Logo Jersey- M",Clothing,Jerseys,38,2014-01-28,140,22100,Mid-Range,436,442,442,50,50,13,1700
+250,"Long-Sleeve Logo Jersey- S",Clothing,Jerseys,38,2014-01-28,140,21450,Mid-Range,426,429,429,50,50,12,1788
+251,"Long-Sleeve Logo Jersey- XL",Clothing,Jerseys,38,2014-01-28,140,20700,Mid-Range,409,413,414,50,50,12,1725
+259,"Patch Kit/8 Patches",Accessories,"Tires and Tubes",1,2014-01-28,140,6378,Low-Performer,2948,3189,3189,2,2,12,532
+260,"Hitch Rack - 4-Bike",Accessories,"Bike Racks",45,2014-01-28,140,39240,Mid-Range,324,327,327,120,120,12,3270
+272,"Women's Mountain Shorts- L",Clothing,Shorts,26,2014-01-28,140,25410,Mid-Range,363,363,363,70,70,12,2118
+273,"Women's Mountain Shorts- M",Clothing,Shorts,26,2014-01-26,140,24640,Mid-Range,352,352,352,70,70,12,2053
+274,"Women's Mountain Shorts- S",Clothing,Shorts,26,2014-01-28,140,21280,Mid-Range,304,304,304,70,70,12,1773
+275,"Short-Sleeve Classic Jersey- L",Clothing,Jerseys,42,2014-01-26,140,20196,Mid-Range,372,374,374,54,54,12,1683
+276,"Short-Sleeve Classic Jersey- M",Clothing,Jerseys,42,2014-01-27,140,21978,Mid-Range,404,407,407,54,54,12,1832
+277,"Short-Sleeve Classic Jersey- S",Clothing,Jerseys,42,2014-01-28,140,21924,Mid-Range,402,406,406,54,54,12,1827
+278,"Short-Sleeve Classic Jersey- XL",Clothing,Jerseys,42,2014-01-28,140,22086,Mid-Range,405,409,409,54,54,12,1841
+279,"Racing Socks- L",Clothing,Socks,3,2014-01-27,140,2430,Low-Performer,269,270,270,9,9,12,203
+280,"Racing Socks- M",Clothing,Socks,3,2014-01-28,140,2682,Low-Performer,295,298,298,9,9,12,224
+281,"All-Purpose Bike Stand",Accessories,"Bike Stands",59,2014-01-28,140,39591,Mid-Range,243,249,249,159,159,13,3045
+282,"LL Mountain Tire",Accessories,"Tires and Tubes",9,2014-01-28,140,21550,Mid-Range,828,860,862,25,25,12,1796
+283,"ML Mountain Tire",Accessories,"Tires and Tubes",11,2014-01-28,140,34800,Mid-Range,1160,1160,1160,30,30,12,2900
+284,"HL Mountain Tire",Accessories,"Tires and Tubes",13,2014-01-28,140,48860,Mid-Range,1395,1395,1396,35,35,13,3758
+285,"LL Road Tire",Accessories,"Tires and Tubes",8,2014-01-28,140,21903,Mid-Range,1029,1043,1043,21,21,13,1685
+286,"ML Road Tire",Accessories,"Tires and Tubes",9,2014-01-28,140,23125,Mid-Range,890,925,925,25,25,12,1927
+287,"HL Road Tire",Accessories,"Tires and Tubes",12,2014-01-28,140,28314,Mid-Range,820,858,858,33,33,13,2178
+288,"Touring Tire",Accessories,"Tires and Tubes",11,2014-01-25,140,27115,Mid-Range,920,935,935,29,29,12,2260
+289,"Mountain Tire Tube",Accessories,"Tires and Tubes",2,2014-01-28,140,15465,Mid-Range,2958,3092,3093,5,5,13,1190
+290,"Road Tire Tube",Accessories,"Tires and Tubes",1,2014-01-28,140,9500,Low-Performer,2225,2375,2375,4,4,13,731
+291,"Touring Tire Tube",Accessories,"Tires and Tubes",2,2014-01-28,140,7435,Low-Performer,1410,1487,1487,5,5,13,572
+292,"Classic Vest- L",Clothing,Vests,24,2014-01-28,140,12480,Mid-Range,195,195,195,64,64,12,1040
+293,"Classic Vest- M",Clothing,Vests,24,2014-01-27,140,12736,Mid-Range,199,199,199,64,64,12,1061
+294,"Classic Vest- S",Clothing,Vests,24,2014-01-28,140,10944,Mid-Range,168,168,171,64,65,12,912
+295,"Water Bottle - 30 oz.",Accessories,"Bottles and Cages",2,2014-01-28,140,21245,Mid-Range,4073,4244,4249,5,5,13,1634
